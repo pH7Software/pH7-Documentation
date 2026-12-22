@@ -1,9 +1,10 @@
 # pH7 Social Dating Builder 🍪 Documentation
 
-_The Documentation for the "pH7 Social Dating Builder" Software._
+This repository preserves the original pH7Builder documentation site.
 
-> **Legacy documentation:** Current pH7Builder installation, requirements, and upgrade instructions are maintained with the [core source code](https://github.com/pH7Software/pH7-Social-Dating-CMS/tree/20.x/docs). Older release-specific advice in this repository must not be used to configure new deployments.
+For current releases, start at the [official pH7Builder documentation](https://ph7builder.com/doc/). The installation, upgrade and operating guides live with the [pH7Builder source](https://github.com/pH7Software/pH7-Social-Dating-CMS) and are included in each release tag.
 
+> **Legacy documentation:** Older release-specific advice in this repository must not be used to configure new deployments.
 
 
 ## Websites
